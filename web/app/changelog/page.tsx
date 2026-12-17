@@ -10,6 +10,12 @@ export const metadata: Metadata = {
 
 const entries = [
   {
+    version: "Desktop v0.6.2 (Windows)",
+    date: "Dec 17, 2026",
+    title: "Your phone stays paired and comes back by itself",
+    body: "A new tab or a reopened browser gets back in without another scan, Keep is asked once, and the Overview comes once per phone and PC. After a Wi-Fi drop, a sleep or a restart the phone reconnects by itself, and a sentence you were saying stays whole. New: use it away from home over Tailscale, paste from the phone and copy from the PC, start Sanketra or lock the PC from the phone, and names for your phone and PC. Windows permission prompts still need the PC's own mouse and keyboard."
+  },
+  {
     version: "Desktop v0.6.1 (Windows)",
     date: "Nov 21, 2026",
     title: "Model downloads never hang, and the PC starts on the model you picked",
