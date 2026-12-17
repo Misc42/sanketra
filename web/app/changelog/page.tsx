@@ -10,6 +10,12 @@ export const metadata: Metadata = {
 
 const entries = [
   {
+    version: "Desktop v0.6.3 (Windows)",
+    date: "Dec 17, 2026",
+    title: "What you dictated leaves the screen by itself",
+    body: "The last sentence no longer stays at the top of the phone page, over the live screen's buttons: it goes away a few seconds after you finish. When ffmpeg is missing on the PC, the Screen tab says so and shows the command that installs it, and ffmpeg works as soon as it is installed, without restarting Sanketra. Windows permission prompts still need the PC's own mouse and keyboard."
+  },
+  {
     version: "Desktop v0.6.2 (Windows)",
     date: "Dec 17, 2026",
     title: "Your phone stays paired and comes back by itself",
