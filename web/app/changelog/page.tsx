@@ -10,6 +10,12 @@ export const metadata: Metadata = {
 
 const entries = [
   {
+    version: "Desktop v0.6.4 (Windows)",
+    date: "Dec 17, 2026",
+    title: "Answer Windows permission prompts from your phone",
+    body: "With the optional add-on Sanketra Admin Control on the PC, the phone page shows Windows permission prompts with Yes and No, and the trackpad, keys and dictation work in administrator windows. You allow each phone at the PC and decide how long it has access: with the PIN each time, for 1 hour to 365 days, or always for your own phone. It works on your home network only."
+  },
+  {
     version: "Desktop v0.6.3 (Windows)",
     date: "Dec 17, 2026",
     title: "What you dictated leaves the screen by itself",
