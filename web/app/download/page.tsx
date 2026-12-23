@@ -238,6 +238,18 @@ export default function DownloadPage() {
               </a>
             ))}
           </div>
+          <p id="admin-control" className="mt-5 max-w-[720px] text-[14.5px] leading-relaxed text-muted">
+            Optional, Windows only: <span className="font-semibold text-ink">Sanketra Admin Control</span> lets
+            the phone answer Windows permission prompts and work windows that run as administrator. An
+            administrator installs it at the PC: on the{" "}
+            <a href="https://github.com/Misc42/sanketra/releases/latest" className="text-accent">
+              latest release
+            </a>
+            , download the file whose name starts with{" "}
+            <span className="font-mono text-[13.5px] text-ink">Sanketra-AdminControl-Setup</span>, run it and
+            choose an Admin PIN. Then choose <span className="font-semibold text-ink">Set up admin control</span>{" "}
+            on the phone page. It works on your home network only.
+          </p>
           <p className="mt-5 text-[13.5px] leading-relaxed text-faint">
             QR won&rsquo;t scan, or it expired? A pairing QR works once and lives five minutes: click{" "}
             <span className="font-semibold text-ink">Regenerate</span> in the pairing window and scan again. Scan
