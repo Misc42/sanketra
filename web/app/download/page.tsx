@@ -198,7 +198,9 @@ export default function DownloadPage() {
               <span className="font-semibold text-accent">3</span>
               <span>
                 Go to <span className="font-semibold text-ink">Settings → General → About → Certificate Trust
-                Settings</span> and turn on <span className="font-semibold text-ink">localhost</span>.
+                Settings</span> and turn on <span className="font-semibold text-ink">Sanketra on this PC</span>.
+                If the PC&rsquo;s certificate was made by Sanketra v0.6.1 or older, as on a Mac or Linux PC with
+                v0.5.3, it is called <span className="font-semibold text-ink">localhost</span>.
               </span>
             </li>
             <li className="flex gap-2.5">
