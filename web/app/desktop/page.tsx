@@ -195,7 +195,7 @@ export default function DesktopPage() {
             {[
               ["5 min", "token life, single use"],
               ["LAN", "only — nothing leaves Wi-Fi"],
-              ["0", "IPs or codes to type"]
+              ["0", "IP addresses to type"]
             ].map(([value, label]) => (
               <div key={value} className="rounded-2xl border border-rule bg-surface p-5">
                 <p className="text-[22px] font-bold text-accent">{value}</p>

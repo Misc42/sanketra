@@ -69,7 +69,8 @@ export default function PairPage() {
             <p className="mt-2.5 text-[15px] leading-relaxed text-muted">
               A pairing QR works once and lives five minutes. If it expired or was already used, click{" "}
               <span className="font-semibold text-ink">Regenerate</span> in the pairing window on the PC and scan
-              the new one. The browser client has no code box, so it always pairs through a fresh QR.
+              the new one. A browser tab always pairs through a fresh QR; an iPhone Home Screen icon asks once
+              for the code the phone shows after the scan.
             </p>
             <p className="mt-3.5 text-sm text-faint">
               iPhone: Safari opens the browser client from the QR. Android: tap{" "}
