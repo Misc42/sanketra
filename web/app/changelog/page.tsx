@@ -10,6 +10,12 @@ export const metadata: Metadata = {
 
 const entries = [
   {
+    version: "Desktop v0.7.2 (Windows)",
+    date: "Dec 26, 2026",
+    title: "Paste that waits for the window, and updates that wait for you",
+    body: "A paste into a busy window now waits until the window has read your text, so your old clipboard is never pasted instead. Phone Paste survives a Wi-Fi blip, and a phone Enter waits behind the sentence you dictated. An update that finishes downloading lets your dictation finish first, a failed update says so and can be tried again, and uninstalling brings back PC speakers a phone had muted. The Screen tab's Monitor picker follows docks, projectors and new resolutions."
+  },
+  {
     version: "Desktop v0.7.1 (Windows)",
     date: "Dec 25, 2026",
     title: "The PIN session shows its time, and slow phones tap right",
