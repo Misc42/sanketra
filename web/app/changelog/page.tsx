@@ -10,6 +10,12 @@ export const metadata: Metadata = {
 
 const entries = [
   {
+    version: "Desktop v0.7.1 (Windows)",
+    date: "Dec 25, 2026",
+    title: "The PIN session shows its time, and slow phones tap right",
+    body: "The admin bar shows how much of the PIN session is left, and Refresh or a reload of the phone page starts the full 30 minutes again without a new PIN. A Wi-Fi drop while the phone reconnects no longer ends admin control, and after the PC's admin helper restarts the owner's phone takes control back by itself. On a slow phone a tap clicks and a short mic hold is typed. The phone keyboard never deletes text in another window. Spoken new lines and your custom words work as you said them, and the PC's speakers come back when the phone stops playing its sound."
+  },
+  {
     version: "Desktop v0.7.0 (Windows)",
     date: "Dec 25, 2026",
     title: "Reconnects that work, admin control without the mouse",
