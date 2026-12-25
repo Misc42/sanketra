@@ -10,6 +10,12 @@ export const metadata: Metadata = {
 
 const entries = [
   {
+    version: "Desktop v0.7.0 (Windows)",
+    date: "Dec 25, 2026",
+    title: "Reconnects that work, admin control without the mouse",
+    body: "The phone page reconnects by itself after Wi-Fi drops, the PC sleeps or the phone locks, and your phone stays one device when the PC address or the Home Screen icon changes. Keep closes when you press it, and the Overview shows once per phone. Windows permission prompts and administrator windows work from the phone without the mouse. One speech model serves the PC app and the phone, so Sanketra uses less memory and graphics memory. You can start Sanketra from your phone on a PC that was just turned on."
+  },
+  {
     version: "Desktop v0.6.4 (Windows)",
     date: "Dec 17, 2026",
     title: "Answer Windows permission prompts from your phone",
